@@ -77,3 +77,6 @@ highest_category = max(category_totals, key=category_totals.get)
 
 # Print the top category and its amount
 print(f"\nTop category: {highest_category} (${category_totals[highest_category]:.2f})")
+# Calculate average amount
+average = total_amount / row_count
+print(f"\nAverage amount: ${average:.2f}")
